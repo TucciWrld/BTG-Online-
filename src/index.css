@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --btg-canvas: #131818;
+  --btg-surface: #1b2223;
+  --btg-elevated: #232c2d;
+  --btg-border: rgba(244, 244, 237, 0.12);
+  --btg-text: #f4f4ed;
+  --btg-muted: rgba(244, 244, 237, 0.68);
+  --btg-accent: #e85d2a;
+  --btg-accent-hover: #f26c3b;
+}
+
+html,
+body,
+#root {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background-color: var(--btg-canvas);
+  color: var(--btg-text);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-overflow-scrolling: auto;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Segoe UI", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Allow text selection inside drawer forms and answers */
+input,
+textarea,
+select,
+.selectable-text {
+  user-select: text;
+  touch-action: auto;
+}
+
+/* Hide scrollbars cleanly inside scrollable drawer panels while keeping swipe/scroll working */
+.drawer-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+@supports (padding: env(safe-area-inset-top)) {
+  .safe-area-inset {
+    padding-top: env(safe-area-inset-top);
+    padding-right: env(safe-area-inset-right);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+  }
+}
+
+/* Hide scrollbars globally outside drawer */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 244, 237, 0.16);
+  border-radius: 3px;
+}
