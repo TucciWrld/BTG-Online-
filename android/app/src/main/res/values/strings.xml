@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BTG Online</string>
+    <string name="title_activity_main">BTG Online</string>
+    <string name="package_name">com.tucciwrld.btgo</string>
+    <string name="custom_url_scheme">com.tucciwrld.btgo</string>
+</resources>
