@@ -1,0 +1,26 @@
+name: Build TypeScript to EXE
+
+on:
+  workflow_dispatch: # Allows you to trigger the build manually from GitHub
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Compile TS to EXE
+        run: bun build ./index.ts --compile --outfile my-app.exe
+
+      - name: Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-executable
+          path: my-app.exe
