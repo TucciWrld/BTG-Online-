@@ -1,7 +1,7 @@
 {
   "name": "btg-online",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Mobile and desktop webviewer for Uga Hot Wheels.",
   "author": "TucciWrld",
   "type": "module",
