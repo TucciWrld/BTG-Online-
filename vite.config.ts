@@ -14,10 +14,16 @@ export default defineConfig(() => {
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: [
+          'favicon.ico',
           'icon.svg',
+          'icon-1024x1024.png',
           'apple-touch-icon.png',
+          'apple-touch-icon-152x152.png',
+          'apple-touch-icon-167x167.png',
+          'apple-touch-icon-180x180.png',
           'pwa-192x192.png',
           'pwa-512x512.png',
+          'pwa-maskable-192x192.png',
           'pwa-maskable-512x512.png',
         ],
         manifest: {
@@ -25,7 +31,7 @@ export default defineConfig(() => {
           name: 'BTG Online',
           short_name: 'BTG Online',
           description:
-            'Full-screen landscape webviewer and data-saving asset preloader for Uga Hot Wheels.',
+            'Full-screen landscape launcher for Uga Hot Wheels with instant asset caching and multi-touch control.',
           theme_color: '#131818',
           background_color: '#131818',
           display: 'fullscreen',
@@ -44,6 +50,18 @@ export default defineConfig(() => {
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
+            },
+            {
+              src: '/icon-1024x1024.png',
+              sizes: '1024x1024',
+              type: 'image/png',
+              purpose: 'any',
+            },
+            {
+              src: '/pwa-maskable-192x192.png',
+              sizes: '192x192',
+              type: 'image/png',
+              purpose: 'maskable',
             },
             {
               src: '/pwa-maskable-512x512.png',

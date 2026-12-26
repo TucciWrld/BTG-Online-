@@ -74,7 +74,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
       <main className="relative z-10 flex flex-col gap-6 px-6 pb-8 sm:px-10 sm:pb-12 max-w-6xl w-full mx-auto">
         <div className="max-w-2xl">
           <p className="text-xs font-medium tracking-wide text-[#f4f4ed]/70">
-            Uga Hot Wheels · Landscape Webviewer · Data Saver
+            Uga Hot Wheels · Fullscreen Landscape
           </p>
           <h1
             className="mt-2 font-display text-5xl sm:text-7xl font-bold tracking-tight leading-[0.95] text-[#f4f4ed]"
@@ -84,7 +84,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           </h1>
           <p className="mt-3 text-sm sm:text-base text-[#f4f4ed]/78 max-w-xl leading-relaxed">
             Caches track assets into app storage, RAM, and GPU memory before launch for
-            lower mobile data usage, full multi-touch control, and zero-scroll landscape play.
+            faster repeat loads, full multi-touch control, and zero-scroll landscape play.
           </p>
         </div>
 

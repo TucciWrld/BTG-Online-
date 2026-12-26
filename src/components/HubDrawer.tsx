@@ -288,8 +288,8 @@ export const HubDrawer: React.FC<HubDrawerProps> = ({
               {/* Preferences */}
               <div>
                 <ToggleRow
-                  label="Data Saver Mode"
-                  description="Serve cached game bundles and models locally first before hitting mobile data."
+                  label="Offline Caching"
+                  description="Keep game bundles and track models stored on your device for instant repeat launches."
                   checked={prefs.dataSaverMode}
                   onChange={(dataSaverMode) =>
                     onUpdatePrefs({ ...prefs, dataSaverMode })
@@ -329,7 +329,7 @@ export const HubDrawer: React.FC<HubDrawerProps> = ({
                 className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-lg border border-white/12 bg-white/5 px-3 text-xs font-medium text-[#f4f4ed]/80 hover:bg-white/10 transition-colors cursor-pointer"
               >
                 <EyeOff className="w-3.5 h-3.5" aria-hidden="true" />
-                Hide corner button (double-tap top-right to restore)
+                Hide floating bubble (double-tap top-right to restore)
               </button>
 
               {cacheSnapshots.length > 0 && (

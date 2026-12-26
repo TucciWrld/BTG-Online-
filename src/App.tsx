@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { onAuthStateChanged, type User } from 'firebase/auth';
-import { SlidersHorizontal } from 'lucide-react';
+import { FloatingMenuBubble } from './components/FloatingMenuBubble';
 import {
   DEFAULT_TARGET_URL,
   createInitialPreloadStats,
@@ -326,24 +326,14 @@ export default function App() {
         style={{ touchAction: 'manipulation' }}
       />
 
-      {/* Minimal top-right edge handle when controls are visible */}
+      {/* Movable floating bubble menu handle */}
       {enteredViewer && !hubOpen && !controlsHidden && (
-        <button
-          type="button"
-          onClick={() => {
+        <FloatingMenuBubble
+          onOpen={() => {
             handleUnlockAudio();
             setHubOpen(true);
           }}
-          aria-label="Open BTG Online menu"
-          className="fixed right-3 top-3 z-30 inline-flex min-h-[42px] min-w-[42px] items-center justify-center gap-2 rounded-lg border border-white/15 bg-[#131818]/65 px-3 text-xs font-medium text-[#f4f4ed] shadow-lg backdrop-blur-md transition-colors hover:bg-[#1b2223]/90 cursor-pointer"
-          style={{
-            marginTop: 'env(safe-area-inset-top)',
-            marginRight: 'env(safe-area-inset-right)',
-          }}
-        >
-          <SlidersHorizontal className="w-4 h-4 shrink-0" aria-hidden="true" />
-          <span className="hidden sm:inline whitespace-nowrap">BTG Menu</span>
-        </button>
+        />
       )}
 
       {/* Invisible double-tap zone to restore controls if hidden */}

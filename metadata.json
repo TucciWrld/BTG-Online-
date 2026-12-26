@@ -1,6 +1,6 @@
 {
   "name": "BTG Online",
-  "description": "Full-screen landscape webviewer and data-saving asset preloader for Uga Hot Wheels with multi-touch, audio unlock, RAM/VRAM warmup, Garage Studio image generation, and Strategy Lab deep reasoning.",
+  "description": "Full-screen landscape launcher for Uga Hot Wheels with multi-touch, audio unlock, RAM/VRAM warmup, Garage Studio, and Strategy Lab.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

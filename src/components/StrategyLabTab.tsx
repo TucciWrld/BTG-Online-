@@ -77,8 +77,8 @@ export const StrategyLabTab: React.FC<StrategyLabTabProps> = ({
           Strategy Lab
         </h3>
         <p className="mt-1 text-xs text-[#f4f4ed]/70 leading-relaxed">
-          High-depth reasoning for WebGL tuning, mobile cache budgets, data-saving
-          architecture, and racing lines.
+          High-depth reasoning for WebGL tuning, cache budgets, smooth frame pacing, and
+          racing lines.
         </p>
       </div>
 
