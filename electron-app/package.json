@@ -1,0 +1,30 @@
+{
+  "name": "btg-online-shell",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Desktop shell for BTG Online.",
+  "author": "TucciWrld",
+  "main": "main.cjs",
+  "build": {
+    "appId": "com.tucciwrld.btgo",
+    "productName": "BTG Online",
+    "electronVersion": "45.8.2",
+    "directories": {
+      "output": "../release"
+    },
+    "files": [
+      "main.cjs",
+      "dist/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
